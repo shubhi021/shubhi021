@@ -61,22 +61,35 @@ Offline action queue with automatic sync, optimistic cart and wishlist updates, 
 
 ## GitHub Stats
 
-<table align="center">
-  <tr>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=dark">
-        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=default">
-      </picture>
-    </td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=dark">
-        <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=default">
-      </picture>
-    </td>
-  </tr>
-</table>
+
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=dark"
+    />
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=default"
+      alt="GitHub Stats"
+      height="180"
+    />
+  </picture>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=dark"
+    />
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=default"
+      alt="Most Used Languages"
+      height="180"
+    />
+  </picture>
+</p>
+
 
 ## Languages
 
