@@ -1,58 +1,84 @@
-# Hi, I'm Shubhi Srivastava 👋
+<h1 align="center">Shubhi Srivastava</h1>
 
-I'm a React Native Developer with 3+ years of experience building
-cross-platform mobile apps for Android and iOS.
-I focus on writing maintainable, performant code and delivering
-reliable mobile experiences at production scale.
+<p align="center">
+  <b>React Native Developer</b> · Android &amp; iOS
+</p>
 
-## 🛠️ Tech Stack
+<p align="center">
+  <a href="https://www.linkedin.com/in/shubhi-srivastava-980523257"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:srivastavashubhi559@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
-**Mobile Development**
-- React Native (Expo & CLI)
-- React Navigation
-- Redux / Redux Toolkit / Zustand
+---
 
-**Backend & APIs**
-- REST APIs / GraphQL
-- Firebase (Auth, Firestore, Cloud Messaging)
-- Node.js (basics)
-- Socket.io (Real-time features)
+## About
 
-**Authentication**
-- Social Login — Google, Facebook, Apple Sign-In
-- Firebase Auth
-- JWT Authentication
+React Native developer with 3+ years of experience building cross-platform mobile apps for Android and iOS. I focus on maintainable, performant code and reliable user experiences in production.
 
-**Push Notifications**
-- Firebase Cloud Messaging (FCM)
-- Expo Notifications
-- OneSignal
+- Open to Frontend / React Native Developer roles
+- Practising data structures and algorithms daily in [dsa-solutions](https://github.com/shubhi021/dsa-solutions)
 
-**UI & Styling**
-- Styled Components
-- React Native Paper
-- Custom Animations (Reanimated, Lottie)
+## Tech Stack
 
-**Tools & DevOps**
-- Git & GitHub
-- VS Code
-- Android Studio / Xcode
-- Postman
-- App deployment — Play Store & App Store
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript |
+| Mobile | React Native (Expo and CLI), React Navigation |
+| Web | React.js |
+| State and data | Redux, Redux Toolkit, Zustand, REST APIs, GraphQL |
+| UI and animation | React Native Paper, Styled Components, Reanimated, Lottie |
+| Backend and real-time | Firebase (Auth, Firestore, Cloud Messaging), Socket.io, Node.js and Express (basics) |
+| Authentication | Firebase Auth, JWT, Google / Facebook / Apple sign-in |
+| Notifications | Firebase Cloud Messaging, Expo Notifications, OneSignal |
+| Testing | Jest, Testing Library, Maestro (E2E) |
+| Tools | Git and GitHub, Android Studio, Xcode, Postman, VS Code, Play Store and App Store deployment |
 
-## 🌍 Languages
-- English — Professional proficiency  
-- Italian — Beginner (currently learning)
+## Featured Projects
 
-## 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/shubhi-srivastava-980523257
-- Email: srivastavashubhi559@gmail.com
+### [chat-app-rn](https://github.com/shubhi021/chat-app-rn): real-time chat app
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&theme=radical)
+Email/password auth, group and private chat, online presence, typing indicators, image sharing and dark mode. Socket.io handles live events; Firestore handles message persistence.
 
-## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com?user=shubhi021&theme=radical)
+`React Native (Expo)` `TypeScript` `Firebase` `Socket.io`
+Backend: [chatapp-backend](https://github.com/shubhi021/chatapp-backend) (Node.js, Express, Socket.io), deployed on Render.
 
-## 🏆 Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&theme=radical)
+### [shop-app-rn](https://github.com/shubhi021/shop-app-rn): e-commerce showcase for the DACH / EU market
+
+Offline action queue with automatic sync, optimistic cart and wishlist updates, German / English localization, GDPR consent and data-export flows, and runtime app-icon switching for light and dark mode.
+
+`React Native` `TypeScript` `Redux Toolkit` `Jest` `Maestro`
+
+### [itiner-ai](https://github.com/shubhi021/itiner-ai): AI travel itinerary app
+
+React Native CLI app that turns a destination and preferences into an editable, LLM-generated day-by-day itinerary.
+
+`React Native (CLI)` `TypeScript`
+
+### [dsa-solutions](https://github.com/shubhi021/dsa-solutions): daily DSA practice
+
+LeetCode solutions organized by topic.
+
+`JavaScript`
+
+## GitHub Stats
+
+<table align="center">
+  <tr>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=dark">
+        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=default">
+      </picture>
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=dark">
+        <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=default">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+## Languages
+
+English (professional proficiency) · Italian (beginner, currently learning)
