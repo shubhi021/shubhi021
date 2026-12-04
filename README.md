@@ -61,9 +61,6 @@ Offline action queue with automatic sync, optimistic cart and wishlist updates, 
 
 ## GitHub Stats
 
-
-## GitHub Stats
-
 <p align="center">
   <picture>
     <source
