@@ -35,6 +35,12 @@ React Native developer with 3+ years of experience building cross-platform mobil
 
 ## Featured Projects
 
+### [itiner-ai](https://github.com/shubhi021/itiner-ai): AI travel planner
+
+React Native app that turns a destination, duration, budget and interests into an editable, Gemini-generated day-by-day itinerary. Includes weather-aware indoor alternatives, map routes per day, an in-trip AI copilot, climate-based packing suggestions and offline access to saved trips. A Node.js backend-for-frontend proxy keeps API keys server-side and applies rate limiting. Covered by 171 tests across 22 suites, with CI on GitHub Actions. A walkthrough video is in the repo README.
+
+`React Native` `TypeScript` `Redux Toolkit` `MMKV` `Node.js` `Gemini API` `Jest`
+
 ### [chat-app-rn](https://github.com/shubhi021/chat-app-rn): real-time chat app
 
 Email/password auth, group and private chat, online presence, typing indicators, image sharing and dark mode. Socket.io handles live events; Firestore handles message persistence.
@@ -48,17 +54,10 @@ Offline action queue with automatic sync, optimistic cart and wishlist updates, 
 
 `React Native` `TypeScript` `Redux Toolkit` `Jest` `Maestro`
 
-### [itiner-ai](https://github.com/shubhi021/itiner-ai): AI travel itinerary app
+### Practice and learning
 
-React Native CLI app that turns a destination and preferences into an editable, LLM-generated day-by-day itinerary.
-
-`React Native (CLI)` `TypeScript`
-
-### [dsa-solutions](https://github.com/shubhi021/dsa-solutions): daily DSA practice
-
-LeetCode solutions organized by topic.
-
-`JavaScript`
+- [dsa-solutions](https://github.com/shubhi021/dsa-solutions): daily LeetCode practice, organized by topic (JavaScript)
+- [frontend-interview-prep](https://github.com/shubhi021/frontend-interview-prep): frontend interview preparation
 
 ## GitHub Stats
 
