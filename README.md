@@ -59,35 +59,6 @@ Offline action queue with automatic sync, optimistic cart and wishlist updates, 
 - [dsa-solutions](https://github.com/shubhi021/dsa-solutions): daily LeetCode practice, organized by topic (JavaScript)
 - [frontend-interview-prep](https://github.com/shubhi021/frontend-interview-prep): frontend interview preparation
 
-## GitHub Stats
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=dark"
-    />
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=shubhi021&show_icons=true&hide_border=true&theme=default"
-      alt="GitHub Stats"
-      height="180"
-    />
-  </picture>
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=dark"
-    />
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhi021&layout=compact&hide_border=true&theme=default"
-      alt="Most Used Languages"
-      height="180"
-    />
-  </picture>
-</p>
-
-
 ## Languages
 
 English (professional proficiency) · Italian (beginner, currently learning)
